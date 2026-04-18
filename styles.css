@@ -1,0 +1,69 @@
+body {
+  background-color: #0f172a;
+  color: #22c55e;
+  display: block;
+  
+}
+.play {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
+#jogo {
+  
+ width: 300px;
+ 
+  h1 {
+  font-weight: 900;
+  text-align: center;
+  font-size: x-large;
+  background: linear-gradient(270deg, #fc0404, #0226f4);
+ text-shadow: 0 0 10px #8b5cf6;
+  background-clip: text;
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+h3 {
+  align-items: center;
+  font-size: x-large;
+  color: #8b5cf6;
+}
+#escolha {
+  
+  background-color: #020617;
+  color: #e2e8f0;
+  border: 1px solid #8b5cf6;
+  font-size: xx-large;
+  width: 80px;
+  height: 50px;
+}
+button{
+    background-color: #581f6d;
+}
+#p{
+    font-size: xx-large;
+    text-align:center;
+    color: #e2e8f0;
+}
+#h2{
+    color: #360362;
+}
+}
+#vitoria{
+  animation: aparecer 0.5s ease-in-out;
+  margin: 20px auto;
+  display: block;
+}
+@keyframes aparecer{
+  from{
+    opacity: 0;
+    transform: scale(0.5);
+  }
+  to{
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+

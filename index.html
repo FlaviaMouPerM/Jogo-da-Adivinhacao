@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Jogo_Adivinhacao</title>
+</head>
+<body>
+    <div id="Imagem">
+        <img src="./imagem/encontreONumero.png" width="100%" height="300">
+    </div>
+    <div class="play">
+        <div id="jogo">
+            <h1>Vamos Jogar</h1>
+            <p> Insira um numero de 0 a 100</p>
+            <h3>Quem eu sou?</h3>
+            
+            <form method="post" onsubmit="jogar(event)"> 
+                <input type="number" id="escolha" min="0" max="100" value="0" name="tentativa"><br>
+                <button type="submit"> Chutar </button>
+               
+            </form>
+             <p id="apresentarTentativas"></p>
+                <p id="mensagem"></p>
+                <p id="quemEuSou"></p> 
+                <h2 id="numerosInseridos"></h2>
+             <img id="vitoria" src="./imagem/vitoria.jpg" style="display: none; width: 200px;">
+           <button id="jogarNovamente" onclick="jogarNovamente()" hidden>Jogar Novamente</button>
+        </div>
+        
+    </div>
+</div>
+<div>
+    
+</div>
+<script src="script.js"></script>
+</body>
+</html>
